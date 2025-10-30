@@ -1,0 +1,16 @@
+{
+	"todos": {
+		"001": {
+			"title": "Погулять с собакой",
+			"completed": false
+		},
+		"002": {
+			"title": "Приготовить обед",
+			"completed": false
+		},
+		"003": {
+			"title": "Узнать что то новое сегодня",
+			"completed": false
+		}
+	}
+}
