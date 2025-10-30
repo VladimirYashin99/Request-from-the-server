@@ -1,0 +1,19 @@
+{
+  "todos": [
+    {
+      "title": "Погулять с собакой",
+      "completed": false,
+      "id": 1
+    },
+    {
+      "title": "Приготовить обед",
+      "completed": false,
+      "id": 2
+    },
+    {
+      "title": "Узнать что то новое сегодня",
+      "completed": false,
+      "id": 3
+    }
+  ]
+}
